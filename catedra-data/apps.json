@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "app-1796191548247",
+    "titulo": "Acordes para Cuatro",
+    "categoria": "Herramienta Musical",
+    "plataforma": "Android",
+    "version": "1.0",
+    "descripcion": "Diccionario de Acordes + Constructor Armónico",
+    "tipoFuente": "archivo",
+    "nombreArchivo": "Acordes para Cuatro.apk",
+    "formato": "APK",
+    "tamanoLegible": "16.8 MB",
+    "urlDescarga": "https://raw.githubusercontent.com/Jhon2780/app-archivos/d503d2f85bc1008b683b64d949c6ec2365c7fd6d/catedra-files/app-1796191548247/app/part_000.bin",
+    "storageProvider": "github",
+    "esPublico": true,
+    "mimeType": "application/vnd.android.package-archive",
+    "totalBytes": 17604918,
+    "chunkCount": 6,
+    "manualTipo": "archivo",
+    "manualNombreArchivo": "Manual_Profesional_Acordes_para_Cuatro.pdf",
+    "manualTamanoLegible": "1.6 MB",
+    "manualTotalBytes": 1682252,
+    "manualChunkCount": 1,
+    "githubChunkUrls": [
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/d503d2f85bc1008b683b64d949c6ec2365c7fd6d/catedra-files/app-1796191548247/app/part_000.bin",
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/d503d2f85bc1008b683b64d949c6ec2365c7fd6d/catedra-files/app-1796191548247/app/part_001.bin",
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/d503d2f85bc1008b683b64d949c6ec2365c7fd6d/catedra-files/app-1796191548247/app/part_002.bin",
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/d503d2f85bc1008b683b64d949c6ec2365c7fd6d/catedra-files/app-1796191548247/app/part_003.bin",
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/d503d2f85bc1008b683b64d949c6ec2365c7fd6d/catedra-files/app-1796191548247/app/part_004.bin",
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/d503d2f85bc1008b683b64d949c6ec2365c7fd6d/catedra-files/app-1796191548247/app/part_005.bin"
+    ],
+    "manualChunkUrls": [
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/d503d2f85bc1008b683b64d949c6ec2365c7fd6d/catedra-files/app-1796191548247/manual/Manual_Profesional_Acordes_para_Cuatro.pdf"
+    ],
+    "manualUrl": "https://raw.githubusercontent.com/Jhon2780/app-archivos/d503d2f85bc1008b683b64d949c6ec2365c7fd6d/catedra-files/app-1796191548247/manual/Manual_Profesional_Acordes_para_Cuatro.pdf"
+  }
+]
