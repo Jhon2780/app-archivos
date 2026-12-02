@@ -1,0 +1,28 @@
+[
+  {
+    "id": "app-1796191400775",
+    "titulo": "Acordes para Cuatro (1)",
+    "categoria": "Herramienta Musical",
+    "plataforma": "Android",
+    "version": "1.0",
+    "descripcion": "s",
+    "tipoFuente": "archivo",
+    "nombreArchivo": "Acordes para Cuatro (1).apk",
+    "formato": "APK",
+    "tamanoLegible": "16.8 MB",
+    "urlDescarga": "https://raw.githubusercontent.com/Jhon2780/app-archivos/561ddb02a5e540cd85109145307c88080ed87ad1/catedra-files/app-1796191400775/app/part_000.bin",
+    "storageProvider": "github",
+    "esPublico": true,
+    "mimeType": "application/vnd.android.package-archive",
+    "totalBytes": 17604918,
+    "chunkCount": 6,
+    "githubChunkUrls": [
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/561ddb02a5e540cd85109145307c88080ed87ad1/catedra-files/app-1796191400775/app/part_000.bin",
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/561ddb02a5e540cd85109145307c88080ed87ad1/catedra-files/app-1796191400775/app/part_001.bin",
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/561ddb02a5e540cd85109145307c88080ed87ad1/catedra-files/app-1796191400775/app/part_002.bin",
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/561ddb02a5e540cd85109145307c88080ed87ad1/catedra-files/app-1796191400775/app/part_003.bin",
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/561ddb02a5e540cd85109145307c88080ed87ad1/catedra-files/app-1796191400775/app/part_004.bin",
+      "https://raw.githubusercontent.com/Jhon2780/app-archivos/561ddb02a5e540cd85109145307c88080ed87ad1/catedra-files/app-1796191400775/app/part_005.bin"
+    ]
+  }
+]
