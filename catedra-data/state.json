@@ -1,0 +1,518 @@
+{
+  "eyebrowHero": "Bien de Interés Cultural de la Nación (2013) · Cordófono Tradicional Venezolano",
+  "tituloHero": "Cátedra de Cuatro Venezolano",
+  "descripcionHero": "Espacio académico dedicado al estudio sistematizado del cuatro criollo: su historia organológica, evolución técnica desde el acompañamiento tradicional hasta el rasgapunteo solista, repertorio cifrado, videoteca y afinación de referencia.",
+  "copyright": "© 2026 Cátedra de Cuatro Venezolano · Todos los derechos reservados.",
+  "creadorPagina": "Formador T.S.U. Jhonatan Díaz",
+  "footerDescripcion": "Plataforma de recursos pedagógicos musicales dedicada a la preservación, estudio técnico y difusión del cuatro venezolano en sus facetas acompañante y solista.",
+  "footerNota": "Esta página no tiene fines lucrativos; es de uso exclusivamente pedagógico, creada para compartir nuestra cultura y mejorar el aprendizaje.",
+  "fuentesUsadas": [
+    "Enciclopedia Libre Wikipedia — Artículo «Cuatro venezolano» (reseña histórica, variantes organológicas y nómina de cuatristas).",
+    "Instituto del Patrimonio Cultural (IPC) — Declaratoria como Bien de Interés Cultural de la Nación (9 de abril de 2013).",
+    "Videoteca pedagógica del Prof. Alis Cruces (YouTube) y repositorio de partituras, videos y recursos en Google Drive.",
+    "Tipografías Google Fonts (Playfair Display, Lora, Plus Jakarta Sans e IBM Plex Mono) e iconografía Lucide."
+  ],
+  "infoAcademica": {
+    "docente": "Formador T.S.U. Jhonatan Díaz",
+    "institucion": "",
+    "contacto": "jhonatandiaztelles@gmail.com"
+  },
+  "historia": {
+    "eyebrow": "Crónica Organológica e Histórica · Patrimonio Cultural de Venezuela",
+    "fechaDeclaratoria": "Declaratoria IPC · 9 de abril de 2013",
+    "titulo": "De la guitarra renacentista al alma sonora de Venezuela: historia, afinación, variantes y linaje del cuatro criollo",
+    "subtitulo": "Un recorrido documental por los orígenes mediterráneos y españoles del instrumento, su arraigo colonial desde Coro y Cumaná, su singular temple reentrante, su familia organológica en Venezuela y los grandes maestros que lo elevaron a instrumento solista de concierto.",
+    "partes": [
+      {
+        "resumen": "Aloja las cuatro clavijas (dos superiores y dos inferiores) que tensan y afinan cada cuerda con precisión.",
+        "id": "clavijero",
+        "titulo": "Clavijero, Pala y Clavijas",
+        "detalle": "Tradicionalmente tallado en cedro o caoba; las clavijas pueden ser de fricción en madera noble o de mecanismo de engranaje."
+      },
+      {
+        "resumen": "Pieza de hueso o ébano que fija la altura y separación inicial de los cuatro órdenes.",
+        "detalle": "Determina la comodidad de la pulsación en los primeros trastes y evita el cerdeo sobre el diapasón.",
+        "titulo": "Cejuela Superior",
+        "id": "cejuela"
+      },
+      {
+        "id": "diapason",
+        "resumen": "Cuello estrecho con entre 14 y 17 trastes metálicos (hasta 22 en modelos de concierto).",
+        "titulo": "Mástil y Diapasón",
+        "detalle": "Permite ejecutar acordes cerrados y pasajes solistas en posiciones agudas más allá del traste XII."
+      },
+      {
+        "detalle": "La tapa —usualmente de pino abeto o cedro— proyecta la brillantez y rapidez de respuesta acústica.",
+        "resumen": "Abertura circular central rodeada de filetes geométricos en madera natural.",
+        "id": "roseta",
+        "titulo": "Boca, Roseta y Tapa Armónica"
+      },
+      {
+        "id": "golpeador",
+        "resumen": "Lámina delgada bajo la boca que protege la madera del impacto constante del frenado.",
+        "titulo": "Golpeador (Tapa Protectora)",
+        "detalle": "Indispensable en el cuatro acompañante debido a la energía del chasquido percutivo en joropos y merengues."
+      },
+      {
+        "resumen": "Ancla las cuatro cuerdas simples afinadas en temple reentrante: La3 – Re4 – Fa♯4 – Si3.",
+        "id": "puente",
+        "detalle": "El Si3 más grave en la 1.ª cuerda crea el timbre campanilleante inconfundible de los acordes criollos.",
+        "titulo": "Puente y Cuerdas de Nailon"
+      }
+    ],
+    "secciones": [
+      {
+        "parrafos": [
+          "El cuatro venezolano —también denominado cuatro criollo, cuatro llanero o cuatro tradicional— debe su nombre a sus cuatro cuerdas simples dispuestas en cuatro órdenes. Pertenece a la familia de las antiguas guitarras y guitarrillas españolas; posee una caja de resonancia pequeña de cintura estrecha, una longitud total que oscila entre 70 y 86 centímetros y un diapasón tradicional de 14 trastes (ampliado entre 16 y 22 trastes en los modelos de concierto). Antiguamente se encordaba con tripa animal, sustituida hoy por cuerdas de nailon.",
+          "Su rasgo organológico más distintivo es su afinación reentrante (no totalmente ascendente). Ordenadas de arriba hacia abajo en posición de ejecución diestra (de la 4.ª cuerda, cercana al rostro, a la 1.ª cuerda, inferior), se afina en La3 – Re4 – Fa♯4 – Si3 —popularmente recordada con la frase mnemotécnica «Cam-bur Pin-tón»—. Al estar la primera cuerda (Si3) afinada una octava grave respecto a la progresión lineal, los acordes suenan cerrados, percutivos y campanilleantes, lo que permite acompañar e impulsar rítmicamente el joropo, la gaita zuliana, el calipso de El Callao, el aguinaldo, el vals, el bambuco, el merengue venezolano en 5/8, el polo, la malagueña y el golpe tocuyano."
+        ],
+        "etiqueta": "01. Etimología, morfología y temple reentrante",
+        "id": "sec-01"
+      },
+      {
+        "id": "sec-02",
+        "parrafos": [
+          "El árbol genealógico del cuatro hunde sus raíces en los antiguos cordófonos del Medio Oriente y el Mediterráneo hasta cristalizar en la guitarra renacentista y la vihuela española de cuatro órdenes a comienzos del siglo XIV. En el siglo XVI ingresó a Venezuela junto a los colonizadores a través de Coro y Cumaná, expandiéndose con rapidez hacia El Tocuyo, Carora, Barquisimeto, los Andes, los valles centrales y los Llanos colombo-venezolanos.",
+          "Mientras en Europa los lutieres —a partir de Vicente Espinel en el siglo XVII— añadieron una quinta y luego una sexta cuerda para configurar la guitarra clásica moderna, en Venezuela el aislamiento colonial y la autosuficiencia de la lutería criolla endógena conservaron intacto el formato pequeño de cuatro órdenes. Durante los siglos XVII al XIX recibió nombres populares como «guitarrita», «discante» o «vihuela criolla», adoptando finalmente la denominación unánime de «cuatro» a principios del siglo XX, época en que brilló la célebre escuela tocuyana de la familia Monterol. No debe confundirse con el cuatro puertorriqueño, que posee cinco órdenes dobles de diez cuerdas metálicas."
+        ],
+        "etiqueta": "02. Raíces renacentistas, colonia y evolución en Venezuela"
+      },
+      {
+        "id": "sec-03",
+        "etiqueta": "03. Del acompañamiento rítmico al cuatro solista de concierto",
+        "parrafos": [
+          "Durante siglos, la función primordial del cuatro fue sostener el entramado armónico y el pulso percutivo del frenado o charrasqueo en parrandas, bailes y cantos populares. Sin embargo, a partir de la primera mitad del siglo XX comenzó una transformación histórica que lo emancipó como instrumento solista de concierto. Pioneros como Jacinto Pérez demostraron desde la radio su capacidad melódica; más tarde, Fredy Reyna ideó un método integral con su temple solista (Mi3 – La3 – Do♯4 – Fa♯4) para expandir la polifonía en el diapasón.",
+          "En las décadas siguientes, Hernán Gamboa sistematizó el «rasgapunteo» (ejecución simultánea de melodía punteada, rasgueo y frenado), y figuras como Cheo Hurtado consolidaron movimientos pedagógicos como La Siembra del Cuatro, abriendo camino a una generación de concertistas y ensambles premiados internacionalmente (como C4 Trío, Jorge Glem y Miguel Siso)."
+        ]
+      },
+      {
+        "id": "sec-04",
+        "etiqueta": "04. Declaratoria como Patrimonio Cultural de la Nación (2013)",
+        "parrafos": [
+          "Por su presencia transversal en prácticamente todas las manifestaciones musicales regionales del país —desde los golpes y tamunangues centro-occidentales hasta la fulía barloventeña, los galerones orientales, el vals andino, la gaita zuliana y el joropo llanero—, el cuatro se convirtió en el símbolo acústico más reconocible de la venezolanidad.",
+          "El 9 de abril de 2013, el Instituto del Patrimonio Cultural (IPC) declaró oficialmente al cuatro venezolano como Bien de Interés Cultural de la Nación, reconociendo tanto la labor artesanal de los lutieres criollos como la memoria viva de sus intérpretes populares y académicos."
+        ]
+      }
+    ],
+    "citaTexto": "«En sus cuatro órdenes caben tanto el galope abierto de la sabana llanera como la filigrana contrapuntística de una sala de concierto».",
+    "citaAutor": "Apuntes de Organología y Cultura Popular Venezolana",
+    "variantes": [
+      {
+        "nombre": "Cuatro Tradicional o Llanero",
+        "cuerdas": "4 cuerdas simples (nailon) · 14 trastes",
+        "descripcion": "Formato estándar de entre 70 y 86 cm de longitud total. Afinado en temple reentrante (La3 – Re4 – Fa♯4 – Si3), es el eje rítmico y armónico del joropo, el vals, la gaita y el aguinaldo.",
+        "id": "var-tradicional"
+      },
+      {
+        "descripcion": "Versión ampliada en diapasón y caja diseñada para la ejecución solista y académica, permitiendo abordar pasajes melódicos agudos y transcripciones polifónicas complejas.",
+        "cuerdas": "4 cuerdas simples · 16 a 22 trastes",
+        "nombre": "Cuatro de Concierto",
+        "id": "var-concierto"
+      },
+      {
+        "id": "var-monterol",
+        "descripcion": "Modelo larense de caja más pequeña y diseño particular —ligado a la escuela de la familia Monterol—, tradicionalmente empleado en los sones de negro del Tamunangue y golpes tocuyanos.",
+        "cuerdas": "5 cuerdas · Tradición de Lara",
+        "nombre": "Cuatro Monterol (Tamunangue)"
+      },
+      {
+        "nombre": "Cuatro y Medio",
+        "cuerdas": "4 cuerdas + 1 cuerda auxiliar fija",
+        "id": "var-cuatro-medio",
+        "descripcion": "Variante histórica hoy en desuso que añadía una quinta cuerda corta sujeta a una clavija en la parte inferior del mástil; al no pisarse, funcionaba como bordón o resonador fijo."
+      },
+      {
+        "descripcion": "Cordófonos tradicionales emparentados con el cuatro que añaden una quinta cuerda grave (o un orden doble/tiple auxiliar en el cinco y medio) para reforzar el brillo armónico.",
+        "nombre": "Cinco y Cinco y Medio",
+        "cuerdas": "5 a 6 cuerdas · Golpe larense",
+        "id": "var-cinco"
+      },
+      {
+        "id": "var-seis-octavo",
+        "nombre": "Seis y Octavo",
+        "cuerdas": "6 cuerdas (5 órdenes) / 8 cuerdas (4 órdenes dobles)",
+        "descripcion": "Variantes de mayor tamaño y registro presentes históricamente en los estados Lara y Falcón. El octavo dispone sus ocho cuerdas en cuatro órdenes dobles afinados al unísono o a la octava."
+      }
+    ],
+    "hitos": [
+      {
+        "id": "hito-1",
+        "descripcion": "Consolidación de la guitarra renacentista y la vihuela de cuatro órdenes.",
+        "fecha": "Siglo XIV · Península Ibérica"
+      },
+      {
+        "descripcion": "Desembarco en Venezuela y expansión hacia El Tocuyo, los Andes, los Llanos y Oriente.",
+        "fecha": "Siglo XVI · Coro y Cumaná",
+        "id": "hito-2"
+      },
+      {
+        "descripcion": "Definición del temple reentrante, variantes regionales (cuatro y medio, cinco, seis, octavo) y escuela Monterol.",
+        "fecha": "Siglos XVIII – XX · Luthería",
+        "id": "hito-3"
+      },
+      {
+        "fecha": "9 de Abril de 2013 · Patrimonio",
+        "id": "hito-4",
+        "descripcion": "Declarado oficialmente Bien de Interés Cultural de la Nación por el Instituto del Patrimonio Cultural."
+      }
+    ],
+    "fotosInstrumento": [
+      {
+        "id": "foto-tapa",
+        "src": "/assets/aistudio/Learn_to_Play_the_Musical_Instruments_You_Love_-_TuCuatro_9300a90e.jfif",
+        "caption": "Tapa armónica en pino abeto y golpeador tradicional de madera oscura.",
+        "alt": "Detalle artesanal de tapa armónica, golpeador y puente de cuatro venezolano"
+      },
+      {
+        "caption": "Cuatro electroacústico moderno con clavijero calado y ecualizador lateral.",
+        "id": "foto-electro",
+        "src": "/assets/aistudio/descarga__6__9f1e1ecd.jfif",
+        "alt": "Cuatro venezolano electroacústico sobre madera rústica al atardecer"
+      },
+      {
+        "src": "/assets/aistudio/Mi_cuatro_Venezolano_78e9177a.jfif",
+        "id": "foto-clave-sol",
+        "alt": "Cuatro venezolano artesanal con clavijero tallado en Clave de Sol",
+        "caption": "Pala artesanal tallada en Clave de Sol y tapa rayada en contraste natural."
+      },
+      {
+        "caption": "Caja de resonancia criolla con doble media luna tradicional en el golpeador.",
+        "id": "foto-jardin",
+        "src": "/assets/aistudio/Cuatro_venezolano__1__209f5169.jfif",
+        "alt": "Cuatro venezolano tradicional apoyado en silla rústica"
+      },
+      {
+        "alt": "Cuatro venezolano de concierto sobre fondo de maderas nobles",
+        "caption": "Maderas seleccionadas de luthería y acabado de concierto.",
+        "id": "foto-lutheria",
+        "src": "/assets/aistudio/Learn_to_Play_the_Musical_Instruments_You_Love_-_TuCuatro__1__b7e8579d.jfif"
+      }
+    ],
+    "maestros": [
+      {
+        "resena": "Eduardo Azuaje, nacido en Lara, fue el gran pionero en emancipar el instrumento del mero acompañamiento de parranda. Desde su debut radial en 1938 y sus giras internacionales, llevó el cuatro criollo a los escenarios de concierto como un vehículo solista de extraordinario virtuosismo.",
+        "epiteto": "El Rey del Cuatro",
+        "anos": "1914 – 2002",
+        "nombre": "Jacinto Pérez",
+        "id": "jacinto-perez",
+        "pie": "Pionero de la emancipación solista y el virtuosismo radial en Venezuela.",
+        "imagen": "/assets/aistudio/Jacinto_8d45ff79.jfif"
+      },
+      {
+        "pie": "Sistematización polifónica y escritura en temple solista.",
+        "imagen": "/assets/aistudio/Fredy_1edee4de.jfif",
+        "anos": "1917 – 2001",
+        "id": "fredy-reyna",
+        "nombre": "Fredy Reyna",
+        "epiteto": "Maestro del Temple Solista",
+        "resena": "Artista plástico, investigador, musicólogo y pedagogo caraqueño que transformó para siempre las posibilidades polifónicas del instrumento. Con su temple solista (Mi3 – La3 – Do♯4 – Fa♯4), sistematizó un método propio capaz de abordar tanto el repertorio tradicional venezolano como la música antigua europea."
+      },
+      {
+        "id": "hernan-gamboa",
+        "epiteto": "Creador del Rasgapunteo",
+        "pie": "Articulación simultánea de melodía punteada y rasgueo.",
+        "resena": "Cofundador de la emblemática agrupación Serenata Guayanesa, revolucionó la ejecución moderna al articular una técnica en la que los cinco dedos de la mano derecha entrelazan simultáneamente la línea melódica punteada, el rasgueo armónico y los frenados percutivos.",
+        "imagen": "/assets/aistudio/hernan_d336ac3b.jfif",
+        "fondoClaro": true,
+        "nombre": "Hernán Gamboa",
+        "anos": "1946 – 2016"
+      },
+      {
+        "nombre": "Cheo Hurtado",
+        "imagen": "/assets/aistudio/CHeo_fdbbad2f.jfif",
+        "pie": "Fuerza rítmica llanera y proyección pedagógica nacional.",
+        "id": "cheo-hurtado",
+        "resena": "Referente indiscutible por el peso rítmico, la limpieza y velocidad de su mano derecha y su dominio de los golpes llaneros y orientales. Como fundador del certamen nacional «La Siembra del Cuatro», impulsó el surgimiento de toda una generación de concertistas.",
+        "anos": "Guayana, n. 1960",
+        "epiteto": "El Sembrador del Cuatro"
+      },
+      {
+        "pie": "Patrimonio de la tonada y el canto llanero con cuatro.",
+        "epiteto": "El Tío Simón · Tonada Llanera",
+        "resena": "Compositor e intérprete universal cuya voz y cuatro criollo dieron forma definitiva a la tonada llanera. Obras como «Caballo Viejo» proyectaron el pulso armónico del cuatro venezolano hacia los escenarios y cancioneros de todo el mundo.",
+        "anos": "1928 – 2014",
+        "id": "simon-diaz",
+        "nombre": "Simón Díaz",
+        "imagen": "/assets/aistudio/Simon_da649055.jfif"
+      },
+      {
+        "nombre": "Gualberto Ibarreto",
+        "epiteto": "Voz y Cuatro de Oriente",
+        "pie": "Polo margariteño, malagueña, jota y fulía oriental.",
+        "anos": "Sucre, n. 1947",
+        "imagen": "/assets/aistudio/Gualberto_21d607ff.jfif",
+        "resena": "Cantor fundamental de la música oriental y tradicional venezolana. Inseparable de su cuatro, consolidó en la memoria popular el sonido del polo margariteño, la malagueña, el galerón y la canción de raíz folclórica.",
+        "id": "gualberto-ibarreto"
+      },
+      {
+        "nombre": "C4 Trío y Nueva Generación",
+        "anos": "Siglo XXI",
+        "imagen": "/assets/aistudio/C4_dc648c44.jfif",
+        "pie": "Diálogo con el jazz, la música sinfónica y escenas globales.",
+        "resena": "Jorge Glem, Edward Ramírez y Héctor Molina (C4 Trío), junto a virtuosos como Miguel Siso y Carlos Capacho, han llevado el cuatro a escenarios globales, conquistando premios Latin Grammy y dialogando con el jazz y la música académica sin perder su raíz.",
+        "id": "c4-trio",
+        "epiteto": "Proyección Sinfónica y Contemporánea"
+      },
+      {
+        "anos": "Carabobo, n. 1992",
+        "imagen": "/assets/aistudio/alis_f8b3a8d0.jfif",
+        "nombre": "Alis Cruces",
+        "id": "alis-cruces",
+        "epiteto": "Concertista y Pedagogo Digital",
+        "pie": "Director de Orquesta Alma Llanera, nominado al Latin Grammy y referente docente.",
+        "resena": "Cuatrista, bandolista y Licenciado en Educación mención Música (UC), formado como solista en el Conservatorio Simón Bolívar con Carlos Capacho. Director musical de la Orquesta Regional Alma Llanera de Carabobo, integrante de Compasses (nominado al Latin Grammy 2020) y autor de una de las escuelas virtuales de cuatro venezolano más influyentes."
+      }
+    ],
+    "directorio": [
+      {
+        "id": "cat-pioneros",
+        "integrantes": [
+          {
+            "nombre": "Jacinto Pérez",
+            "aporte": "«El Rey del Cuatro». Emancipó el instrumento del mero acompañamiento hacia el recital solista desde la radio en 1938.",
+            "id": "dir-jacinto"
+          },
+          {
+            "nombre": "Fredy Reyna",
+            "id": "dir-fredy",
+            "aporte": "Musicólogo y concertista. Creó el temple solista (Mi3 – La3 – Do♯4 – Fa♯4) y un método integral de escritura polifónica."
+          },
+          {
+            "id": "dir-hernan",
+            "aporte": "Cofundador de Serenata Guayanesa y sistematizador del «rasgapunteo», uniendo melodía, armonía y percusión simultáneas.",
+            "nombre": "Hernán Gamboa"
+          },
+          {
+            "nombre": "César del Ávila",
+            "id": "dir-cesar",
+            "aporte": "Referente histórico del cuatro solista venezolano y difusor del repertorio tradicional en salas de concierto."
+          },
+          {
+            "id": "dir-augusto",
+            "aporte": "Destacado concertista y arreglista de obras venezolanas y académicas adaptadas al cuatro solista.",
+            "nombre": "Sir Augusto Ramírez"
+          },
+          {
+            "id": "dir-enio",
+            "aporte": "Concertista, compositor y docente dedicado a la formación académica del cuatro venezolano.",
+            "nombre": "Enio Escauriza"
+          },
+          {
+            "id": "dir-proto",
+            "nombre": "Proto López",
+            "aporte": "Intérprete y maestro reconocido dentro de la tradición del cuatro solista y de cámara."
+          },
+          {
+            "nombre": "Ángel Melo",
+            "id": "dir-angel",
+            "aporte": "Cuatrista virtuoso ligado a proyectos emblemáticos de música venezolana y fusiones como El Trabuco Venezolano."
+          },
+          {
+            "id": "dir-ali",
+            "nombre": "Alí Agüero",
+            "aporte": "Músico, cantautor, arreglista y compositor vinculado a la Onda Nueva y al desarrollo armónico del cuatro."
+          },
+          {
+            "aporte": "Concertista falconiano de proyección internacional, reconocido por la riqueza contrapuntística de sus arreglos.",
+            "nombre": "Gustavo Colina",
+            "id": "dir-gustavo"
+          }
+        ],
+        "categoria": "Pioneros, Solistas y Pedagogos Históricos"
+      },
+      {
+        "id": "cat-contemporaneos",
+        "integrantes": [
+          {
+            "aporte": "«El Sembrador del Cuatro». Virtuoso de la mano derecha y fundador del festival y movimiento pedagógico «La Siembra del Cuatro».",
+            "id": "dir-cheo",
+            "nombre": "Cheo Hurtado"
+          },
+          {
+            "id": "dir-aquiles",
+            "nombre": "Aquiles Báez",
+            "aporte": "Guitarrista, cuatrista, compositor y arreglista clave en el diálogo entre la música tradicional venezolana y el jazz."
+          },
+          {
+            "id": "dir-nelson",
+            "nombre": "Nelson González",
+            "aporte": "Intérprete y cultor destacado en el desarrollo técnico del cuatro contemporáneo y el acompañamiento tradicional."
+          },
+          {
+            "nombre": "Roberto Todd",
+            "id": "dir-roberto",
+            "aporte": "Cuatrista y concertista dedicado al repertorio instrumental venezolano y latinoamericano."
+          },
+          {
+            "nombre": "Albert Hernández",
+            "aporte": "Intérprete virtuoso de la escuela solista moderna y colaborador de importantes ensambles nacionales.",
+            "id": "dir-albert"
+          },
+          {
+            "nombre": "Jorge Glem",
+            "id": "dir-jorge",
+            "aporte": "Cuatrista, productor y cofundador de C4 Trío; ganador del Latin Grammy y referente mundial de la vanguardia del cuatro."
+          },
+          {
+            "aporte": "Integrante de C4 Trío, compositor y arreglista que ha renovado el lenguaje del cuatro solista y de ensamble.",
+            "id": "dir-edward",
+            "nombre": "Edward Ramírez"
+          },
+          {
+            "aporte": "Integrante de C4 Trío y Los Sinvergüenzas; destacado concertista y pedagogo de la escena contemporánea.",
+            "nombre": "Héctor Molina",
+            "id": "dir-hector"
+          },
+          {
+            "nombre": "Miguel Siso",
+            "id": "dir-miguel",
+            "aporte": "Concertista y compositor ganador del Latin Grammy, impulsor del cuatro instrumental en diálogo con el jazz y el mundo."
+          },
+          {
+            "nombre": "Carlos Capacho",
+            "id": "dir-capacho",
+            "aporte": "Cuatrista y compositor formado entre la música tradicional y académica, reconocido por su escritura sinfónica y de cámara."
+          },
+          {
+            "id": "dir-alis",
+            "nombre": "Alis Cruces",
+            "aporte": "Concertista, director de la Orquesta Alma Llanera de Carabobo, integrante de Compasses (nominado al Latin Grammy) y referente de la enseñanza audiovisual del cuatro."
+          }
+        ],
+        "categoria": "Concertistas, Renovadores y Pedagogos Contemporáneos"
+      },
+      {
+        "id": "cat-cantautores",
+        "categoria": "Cantautores y Cultores Vocales Inseparables del Cuatro",
+        "integrantes": [
+          {
+            "id": "dir-simon",
+            "aporte": "«El Tío Simón». Creador de la tonada llanera universal y emblema de la unión entre la voz popular y el cuatro venezolano.",
+            "nombre": "Simón Díaz"
+          },
+          {
+            "id": "dir-gualberto",
+            "nombre": "Gualberto Ibarreto",
+            "aporte": "Baluarte del oriente venezolano; llevó el polo, la malagueña y la jota con el cuatro a la memoria colectiva del país."
+          },
+          {
+            "nombre": "Alí Primera",
+            "id": "dir-aliprimera",
+            "aporte": "Cantautor del pueblo venezolano cuyo discurso poético y musical estuvo inseparablemente acompañado por su cuatro."
+          },
+          {
+            "nombre": "Cecilia Todd",
+            "id": "dir-cecilia",
+            "aporte": "Una de las voces fundamentales de la música tradicional venezolana, siempre acompañada por la pulsación íntima del cuatro."
+          },
+          {
+            "aporte": "Cantante y virtuoso ejecutante del cuatro que ha fusionado los ritmos tradicionales venezolanos con el pop, la salsa y el jazz.",
+            "id": "dir-pollo",
+            "nombre": "Rafael «El Pollo» Brito"
+          }
+        ]
+      }
+    ]
+  },
+  "temples": [
+    {
+      "titulo": "1. Afinación Tradicional",
+      "descripcion": "Primera cuerda reentrante (Si 3 grave), ideal para acompañamiento y rasgueo criollo.",
+      "etiqueta": "Temple Estándar · «Cambur Pintón»",
+      "cuerdas": [
+        {
+          "subtitulo": "Cam-",
+          "orden": "4.ª cuerda (Superior)",
+          "id": "trad-4",
+          "nota": "La 3",
+          "ratioDesdeLa4": 0.5
+        },
+        {
+          "subtitulo": "-bur",
+          "ratioDesdeLa4": 0.6674199270850172,
+          "orden": "3.ª cuerda",
+          "nota": "Re 4",
+          "id": "trad-3"
+        },
+        {
+          "orden": "2.ª cuerda",
+          "subtitulo": "Pin-",
+          "id": "trad-2",
+          "nota": "Fa♯ 4",
+          "ratioDesdeLa4": 0.8408964152537145
+        },
+        {
+          "id": "trad-1",
+          "ratioDesdeLa4": 0.5612310241546865,
+          "subtitulo": "-tón (reentrante)",
+          "nota": "Si 3",
+          "orden": "1.ª cuerda (Inferior)"
+        }
+      ],
+      "nombreCorto": "Tradicional",
+      "colorTema": "orange",
+      "id": "tradicional",
+      "cadencia": "«Cam-bur Pin-tón»"
+    },
+    {
+      "descripcion": "Afinación ascendente de concierto en Mi 3 – La 3 – Do♯ 4 – Fa♯ 4 (E3 – A3 – C♯4 – F♯4) con la 1.ª prima aguda y sostenida.",
+      "cadencia": "Mi 3 · La 3 · Do♯ 4 · Fa♯ 4",
+      "nombreCorto": "Solista (Fredy Reyna)",
+      "etiqueta": "Temple Solista (Fredy Reyna) · Mi 3 – La 3 – Do♯ 4 – Fa♯ 4",
+      "id": "solista",
+      "cuerdas": [
+        {
+          "subtitulo": "E3 · la más grave",
+          "id": "sol-4",
+          "orden": "4.ª cuerda (Grave)",
+          "ratioDesdeLa4": 0.3745767692191704,
+          "nota": "Mi 3"
+        },
+        {
+          "id": "sol-3",
+          "subtitulo": "A3 · una octava abajo del La 440",
+          "nota": "La 3",
+          "ratioDesdeLa4": 0.5,
+          "orden": "3.ª cuerda (Guía)"
+        },
+        {
+          "nota": "Do♯ 4",
+          "subtitulo": "C♯4 · sostenido",
+          "id": "sol-2",
+          "orden": "2.ª cuerda",
+          "ratioDesdeLa4": 0.6299605249474366
+        },
+        {
+          "subtitulo": "F♯4 · aguda y sostenida",
+          "id": "sol-1",
+          "orden": "1.ª cuerda (Prima)",
+          "ratioDesdeLa4": 0.8408964152537145,
+          "nota": "Fa♯ 4"
+        }
+      ],
+      "colorTema": "amber",
+      "titulo": "2. Temple Solista (Fredy Reyna)"
+    }
+  ],
+  "ocultosDriveIds": [],
+  "drivePublicFolders": {
+    "partiturasUrl": "",
+    "recursosUrl": "https://drive.google.com/drive/folders/1KzwmQWKzVRyC9OJWB2NpmzWYYgDmC5Fm?usp=drive_link",
+    "videosUrl": ""
+  },
+  "drivePublicItems": [],
+  "videos": [
+    {
+      "genero": "Prof. Alis Cruces · YouTube",
+      "tipo": "youtube",
+      "id": "vid-yt-alis-1",
+      "titulo": "Tutorial de Cuatro Básico #1 — Partes, Afinación, Tablatura y Ritmo de Vals",
+      "youtubeId": "56b-ssRNQhk",
+      "nivel": "Iniciación",
+      "duracion": "11:19",
+      "detalle": "Clase fundamental del maestro Alis Cruces: anatomía del cuatro venezolano, afinación tradicional (La-Re-Fa♯-Si), lectura de tablatura, ritmo de vals en 3/4 y primeros acordes."
+    }
+  ],
+  "partituras": [],
+  "recursos": []
+}
